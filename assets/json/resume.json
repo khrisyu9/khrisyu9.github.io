@@ -3,10 +3,10 @@
     "name": "Yue Yu",
     "label": "",
     "image": "",
-    "email": "yyu3_at_iu_dot_edu",
+    "email": "khrisyu_at_outlook_dot_com",
     "phone": "",
     "url": "https://khrisyu9.github.io",
-    "summary": "PhD candidate in Statistical Science at Indiana University",
+    "summary": "Ph.D. candidate in Statistical Science researching LLM post-training, reinforcement learning, and test-time reasoning, with recent work on diffusion language models and agentic LLM systems. Also interested in sports analytics and spatial statistics on the sphere.",
     "location": {
       "address": "729 E 3rd St, Room 301",
       "postalCode": "47405",
@@ -24,76 +24,75 @@
   },
   "work": [
     {
+      "name": "Amazon, Artificial General Intelligence (AGI)",
+      "position": "Applied Scientist",
+      "url": "https://www.amazon.science/",
+      "location": "Bellevue, WA",
+      "startDate": "2027-01",
+      "summary": "Starting Jan. 2027"
+    },
+    {
+      "name": "Amazon, Supply Chain Optimization Technologies (SCOT)",
+      "position": "Applied Scientist Intern",
+      "url": "https://www.amazon.science/tag/supply-chain-optimization-technologies",
+      "location": "Bellevue, WA",
+      "startDate": "2026-05",
+      "endDate": "2026-08",
+      "highlights": [
+        "Fine-tuned a compact, supply-chain-specific embedding model for natural-language query-to-skill routing, improving routing accuracy by 60% over the production baseline and eliminating per-call external API fees.",
+        "Developed a continual-learning framework that incorporates newly added skills through lightweight online fine-tuning while preserving performance on existing routes and mitigating catastrophic forgetting.",
+        "Built an LLM-as-a-judge evaluation harness for supply-chain root-cause analysis; fine-tuned specialized Qwen3.5 models for structured claim extraction and verdict classification to replace Claude Opus calls with in-house inference."
+      ]
+    },
+    {
       "name": "Baim Institute for Clinical Research",
       "position": "SAS Programmer",
       "url": "https://www.baiminstitute.org/",
-      "location": "Boston, MA, US",
+      "location": "Boston, MA",
       "startDate": "2020-11",
       "endDate": "2021-06",
-      "highlights": ["Supported the continued success and quality of biostatistics clinical research projects",
-        "Performed SAS programming using such techniques as macro language, advanced data manipulation techniques, and statistical procedures (e.g., PROC GLM, PROC FREQ, PROC REPORT)",
-        "Reviewed and provided feedback regarding data management plans and research manuscripts for publication"]
-    },
-    {
-      "organization": "Bank of Montreal",
-      "location": "Guangzhou, GD, CN",
-      "position": "Global IT Risk Management Assistant",
-      "url": "https://bmo.com",
-      "startDate": "2018-01",
-      "endDate": "2018-05",
-      "highlights": ["Completed 12 main technology risk governance and supplier risk assessments and data protection projects",
-        "Aligned objectives and bridged communications with Oracle teams to perform internet data analysis using SQL"]
-    },
-    {
-      "organization": "adidas AG",
-      "location": "Beijing, CN",
-      "position": "Business Analytics Assistant",
-      "url": "https://www.adidas-group.com/",
-      "startDate": "2017-07",
-      "endDate": "2017-12",
-      "highlights": ["Tasked with collating, stratifying, and visualizing 20% of North Region sales data in Q3 & Q4 2017",
-        "Optimized and enhanced sales prediction models by leveraging historical data and market research"]
+      "highlights": [
+        "Automated statistical analysis pipelines for 10,000+ patient records across 5+ cardiovascular trials, reducing analysis turnaround from weeks to days through optimized SAS macros.",
+        "Implemented generalized linear, survival, and mixed-effects models in collaboration with biostatisticians and clinicians to support analyses for FDA regulatory submissions."
+      ]
     }
   ],
   "education": [
     {
       "institution": "Indiana University",
-      "location": "Bloomington, IN, US",
+      "location": "Bloomington, IN",
       "url": "https://www.iu.edu/",
-      "area": "Statistical Science, with a M.S. in Computer Science",
-      "studyType": "Doctor of Philosophy",
+      "studyType": "Ph.D. in Statistical Science (Expected Jan. 2027)",
+      "area": "M.S. in Computer Science, May 2026",
       "startDate": "2021-08",
-      "endDate": "2026-12",
-      "gpa": "3.9",
-      "courses": ["Advanced Statistical Theory I & II", "Seminar on Statistical Theory",
-        "High-dimensional Statistical Analysis",
-        "Theory of Probability",
-        "Elements of Artificial Intelligence", "Data Mining", "Machine Learning",
-      "Applied Algorithms", "Computer Vision"]
+      "endDate": "2027-01"
     },
     {
       "institution": "University of Michigan",
-      "location": "Ann Arbor, MI, US",
+      "location": "Ann Arbor, MI",
       "url": "https://www.umich.edu/",
-      "area": "Applied Statistics & Sport Management",
-      "studyType": "Master of Science (Dual Degrees)",
+      "studyType": "M.S. in Applied Statistics",
+      "area": "M.S. in Sport Management",
       "startDate": "2018-09",
-      "endDate": "2020-05",
-      "gpa": "3.7",
-      "courses": ["Statistical Inference", "Bayesian modeling and computation", "Nonparametric Statistics",
-        "Financial Management for the Sport Industry", "Strategic Management in Sport"]
+      "endDate": "2020-05"
     },
     {
-      "institution": "Sun Yat-sen University (中山大学)",
-      "location": "Guangzhou, GD, US",
+      "institution": "Columbia University",
+      "location": "New York, NY",
+      "url": "https://www.columbia.edu/",
+      "studyType": "Undergraduate Exchange Program",
+      "area": "Statistics",
+      "startDate": "2017-01",
+      "endDate": "2017-05"
+    },
+    {
+      "institution": "Sun Yat-sen University",
+      "location": "Guangzhou, China",
       "url": "https://sysu.edu.cn/",
-      "area": "Theoretical and Applied Mechanics, with a minor in Statistics",
-      "studyType": "Bachelor of Engineering",
+      "studyType": "B.E. in Theoretical & Applied Mechanics",
+      "area": "Minor in Statistics",
       "startDate": "2014-08",
-      "endDate": "2018-06",
-      "gpa": "3.4",
-      "courses": ["Advanced Mathematics 1(Highest Level) I & II", "Linear Algebra", "Computer Algorithmic Language",
-      "Ordinary Differential Equations", "Methods of Mathematical Physics", "Operations Research"]
+      "endDate": "2018-06"
     }
   ],
   "awards": [
@@ -107,7 +106,7 @@
   ],
   "certificates": [
     {
-      "name": "Stochastics Processes",
+      "name": "Stochastic Processes",
       "date": "2020-11-03",
       "issuer": "Higher School of Economics, National Research University | Coursera",
       "url": "https://www.coursera.org/account/accomplishments/certificate/8SDEVE744SSE",
@@ -149,29 +148,21 @@
       "icon": "fa-solid fa-clipboard-check"
     }
   ],
-  "publications": [
-    {
-      "name": "Obstructive sleep apnea in older adults: geographic disparities in PAP treatment and adherence",
-      "publisher": "Journal of Clinical Sleep Medicine",
-      "releaseDate": "2021-03-01",
-      "url": "https://jcsm.aasm.org/doi/full/10.5664/jcsm.8914",
-      "summary": "Significant state-level and regional disparities of PAP treatment and adherence among Medicare beneficiaries with OSA suggest gaps in delivery of OSA care for older Americans."
-    }
-  ],
   "skills": [
     {
+      "name": "Machine Learning / Artificial Intelligence",
+      "icon": "fa-solid fa-brain",
+      "keywords": ["PyTorch", "vLLM", "Transformers", "Diffusers", "Keras", "scikit-learn"]
+    },
+    {
       "name": "Programming Languages",
-      "level": "Master",
-      "icon": "fa-solid fa-laptop",
-      "keywords": [
-        "Python",
-        "R",
-        "SQL",
-        "SAS",
-        "Matlab",
-        "C++",
-        "LaTeX"
-      ]
+      "icon": "fa-solid fa-laptop-code",
+      "keywords": ["Python", "R", "C++", "SAS", "SQL", "MATLAB", "Fortran"]
+    },
+    {
+      "name": "Tools",
+      "icon": "fa-solid fa-screwdriver-wrench",
+      "keywords": ["Git", "NumPy", "pandas", "Matplotlib", "Jupyter", "Wandb", "LaTeX"]
     }
   ],
   "languages": [
@@ -202,7 +193,7 @@
       "icon": "fa-solid fa-tag",
       "keywords": [
         "Spatial Statistics",
-        "Variagram",
+        "Variogram",
         "Reinforcement Learning",
         "Generative AI Models",
         "Diffusion Models",
@@ -213,11 +204,92 @@
   ],
   "projects": [
     {
-      "name": "Sample and Computationally Efficient Continuous-Time Reinforcement Learning",
-      "summary": "Continuous-time reinforcement learning (CTRL) provides a principled framework for sequential decision-making in environments where interactions evolve continuously over time. Despite its empirical success, the theoretical understanding of CTRL remains limited, especially in settings with general function approximation. In this work, we propose a model-based CTRL algorithm that achieves both sample and computational efficiency. Moreover, we introduce structured policy updates and an alternative measurement strategy that significantly reduce the number of policy updates and rollouts while maintaining competitive sample efficiency. Our proposed algorithms are validated through experiments on continuous control tasks and diffusion model fine-tuning, demonstrating comparable performance with significantly fewer policy updates and rollouts.",
-      "highlights": ["Continuous-time Reinforcement Learning", "Sampling and Computationally Efficient", "Policy Update and Measurement Strategy Algorithm"],
-      "startDate": "2024-07-01",
-      "endDate": "2025-02-10"
+      "name": "Replay-Based Commit-Aware Policy Distillation for Diffusion LLMs",
+      "summary": "Project Leader | LLM Post-Training & Test-Time Scaling",
+      "startDate": "2026-10",
+      "highlights": [
+        "Designed an offline distillation method for block-diffusion LLMs that replays the student’s own decoding paths, scored once by the teacher, and adds three loss terms that correct which tokens get committed, when, and how under confidence-threshold decoding.",
+        "Matched online on-policy distillation trained on the same 96K rollouts at about one-fifth of its GPU-hours, and improved six-benchmark math accuracy by up to 7.8 points across three students (1.7B–4B) and four block sizes (4–32)."
+      ]
+    },
+    {
+      "name": "Exploration-Preserving RL for Diffusion LLMs",
+      "summary": "Project Leader | LLM Post-Training & Test-Time Scaling",
+      "startDate": "2026-01",
+      "endDate": "2026-05",
+      "highlights": [
+        "Developed StepRS-GRPO, a denoising-aware, risk-sensitive RL objective that calibrates risk sensitivity to model solve rate and decays it across reverse-diffusion steps to preserve exploration and limit late-stage policy over-sharpening.",
+        "Improved pass@1 by 4 percentage points and pass@64 by 14% over standard GRPO on math reasoning benchmarks while recovering answer diversity on 0.6B–8B masked and block-diffusion LLMs."
+      ]
+    },
+    {
+      "name": "Reward-Filtered Test-Time Compute for LLMs",
+      "summary": "Project Leader | LLM Post-Training & Test-Time Scaling",
+      "startDate": "2025-03",
+      "endDate": "2025-09",
+      "highlights": [
+        "Developed reward-filtered inference-time optimization for LLM reasoning, achieving a 30% reduction in serving cost and reasoning-accuracy gains of up to 20% in benchmark evaluations.",
+        "Evaluated 10,000+ test cases across Qwen3 and GPT-5 model families and multiple verification methods, assessing the robustness of performance gains on scientific question-answering benchmarks."
+      ]
+    },
+    {
+      "name": "Geometry-Aware Deep Kriging on the Sphere",
+      "summary": "Project Leader | Theoretical RL & Statistical Modeling",
+      "startDate": "2025-04",
+      "endDate": "2026-03",
+      "highlights": [
+        "Developed a Deep Kriging framework for spherical data with five geometry-aware basis constructions, integrating neural spatial modeling with spherical covariance structure and positive-definiteness guarantees.",
+        "Achieved near-Gaussian-process accuracy on TOMS ozone with a 216× runtime speedup and scaled prediction to million-point ERA5 data."
+      ]
+    },
+    {
+      "name": "Multi-Task Offline RL under Sparse Rewards",
+      "summary": "Project Leader | Theoretical RL & Statistical Modeling",
+      "startDate": "2024-12",
+      "endDate": "2025-08",
+      "highlights": [
+        "Established a theoretical framework for sparse-reward multi-task offline RL, proving within the model assumptions that shared transition estimation is independent of reward sparsity while task-specific estimation occurs in a compact latent space.",
+        "Benchmarked on Meta-World, Ant-direction, and synthetic linear MDPs; found that additional training tasks mitigate sparsity-induced degradation and that return-conditioned Prompt-DT-style methods are more robust than Bellman-based MT-CQL-style methods in the evaluated settings."
+      ]
+    },
+    {
+      "name": "Michigan Pharmacy Fraud Analysis",
+      "summary": "Project Team Member | Theoretical RL & Statistical Modeling",
+      "startDate": "2020-05",
+      "endDate": "2020-12",
+      "highlights": [
+        "Developed positive–unlabeled learning models for pharmacy fraud detection, achieving 0.88 AUC with feature engineering, dimensionality reduction, and missing-data imputation.",
+        "Presented interpretable model results and data visualizations to the Michigan state government’s Office of the Inspector General."
+      ]
+    },
+    {
+      "name": "Two-Tier Bayesian Copula Models for NBA Player Roles",
+      "summary": "Project Leader | Sports Analytics",
+      "startDate": "2026-01",
+      "highlights": [
+        "Developed a two-tier Bayesian Gaussian copula mixture separating size and career stage from roles, using regrouping-restart mode search, warp-III bridge sampling, and certified Hermite expansions.",
+        "Recovered six roles across 1,474 NBA player-seasons, outperforming listed positions and nine published clusterings on held-out 2025–26 log density (by 0.35–1.53) and improving young-player role forecasts."
+      ]
+    },
+    {
+      "name": "Shooting for Fit: Stochastic NBA Roster Construction",
+      "summary": "Project Leader | Sports Analytics",
+      "startDate": "2026-03",
+      "endDate": "2026-11",
+      "highlights": [
+        "Coupled a Bayesian 25-cell spatial shot-pattern model with a CVaR two-stage stochastic MILP encoding NBA salary-cap rules, adaptive lineup minutes, and playoff-defense stress tests.",
+        "Evaluated across 240 team-offseasons and two frozen held-out seasons, outperforming realized rosters in 99% of cases (+5.65 points per 100 possessions) and shooter-only plans by +1.38."
+      ]
+    },
+    {
+      "name": "The Load Management Paradox: Causal NBA Injury Modeling",
+      "summary": "Project Leader | Sports Analytics",
+      "startDate": "2025-10",
+      "endDate": "2026-03",
+      "highlights": [
+        "Formalized the NBA workload–injury paradox as healthy-worker collider bias via causal DAGs and developed MS-PEM, unifying stabilized IPTW, piecewise-exponential additive hazards, and weighted cumulative exposure.",
+        "Verified selection-driven sign reversal in simulation and analyzed 78,594 NBA player-games (2,439 injuries), reliably shifting hazards toward true risk (up to 78% weight attenuation under light penalization)."
+      ]
     }
   ]
 }
