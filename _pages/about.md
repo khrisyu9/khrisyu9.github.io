@@ -35,7 +35,7 @@ Some of my past and current projects include:
 
 - **Artificial Intelligence**: *Continuous-Time and Multi-Task Reinforcement Learning*, *Test-Time Inference for LLMs*, *SFT/OPD/RL Post-Training for LLMs*
 - **Spatial Statistics**: *Deep Kriging on the Sphere*
-- **Sports Analytics**: *Causal Inference for Injury and Load Management*, *Bayesian Copula Clustering of Players*, *Operations Research for Roster Construction*
+- **Sports Analytics**: *Causal Inference for Injury and Load Management*, *Bayesian Copula Clustering of Players*, *Operations Research for Roster Construction*, *Cognitive Diagnostic Models for Expected Goals in Soccer*
 
 
 Please feel free to reach out by [email](mailto:yyu3@iu.edu) or [LinkedIn](https://www.linkedin.com/in/khrisyu) message if you are interested in research collaborations or would like to connect for discussion! :fire:
